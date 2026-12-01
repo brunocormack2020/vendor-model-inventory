@@ -43,7 +43,7 @@ The CSV is immediately usable in Excel without installing dependencies. The opti
 
 ## Vendor Markdown reports
 
-Every refresh regenerates the following reports, grouped by model family, with counts, lifecycle dates, replacement/routing details and official source references:
+Every refresh regenerates the following reports. Each is a vendor-filtered equivalent of the All Models Excel sheet: the exact same columns (in the same order), full source URLs and field-level evidence, and every model identifier for that vendor in the master JSON. No model families or lifecycle statuses are excluded.
 
 - [OpenAI](reports/openai.md)
 - [Anthropic (Claude)](reports/anthropic.md)
@@ -55,7 +55,7 @@ To regenerate all three from the existing JSON inventory without querying vendor
 .\.venv\Scripts\python.exe inventory.py markdown
 ```
 
-The reports are deterministic derived outputs, committed by the daily workflow along with JSON and CSV. Unknown dates are shown as a dash, and earliest retirement dates are not treated as confirmed shutdowns.
+The reports are deterministic derived outputs, committed by the daily workflow along with JSON and CSV. Missing values are blank, as in Excel, and earliest retirement dates are not treated as confirmed shutdowns. Markdown escapes special characters without dropping their values. All formats use the shared `inventory_schema.py` field order and value serialization. A local refresh does not automatically update GitHub; run the Actions workflow to refresh the repository independently, or publish reviewed local inventory changes.
 
 ## Create the GitHub repository
 

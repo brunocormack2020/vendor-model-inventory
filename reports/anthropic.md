@@ -1,28 +1,15 @@
 # Anthropic Model Inventory
 
-Generated from the master model inventory (`data/models.json`).
+Vendor-filtered equivalent of the All Models Excel sheet, generated from [`data/models.json`](../data/models.json).
 
 **Total model identifiers:** 3
 
-**Lifecycle status:** active: 1, deprecated: 1, retired: 1
+All columns and model records are included. Empty cells indicate missing values; earliest retirement is not a confirmed shutdown. Dates and lifecycle status are reported as recorded, including historical and retired models.
 
-A dash (—) means no value is documented in the inventory. An earliest retirement date is a lower bound, not a confirmed shutdown. Historical and retired models are retained. Month-only dates preserve vendor precision. Source coverage may be incomplete; see [`source_health.json`](../data/source_health.json).
+| vendor | family | model_name | model_id | version | identifier_type | release_date | release_date_precision | release_type | api_created_date | lifecycle_status | deprecation_date | earliest_retirement_date | earliest_retirement_date_precision | retirement_date | retirement_date_precision | replacement | routing_target | availability_note | first_discovered | last_updated | source_urls | evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Anthropic | Claude Opus | Claude Opus 4.5 | claude-opus-4-5-20251101 | 4.5 | snapshot |  |  | unknown |  | deprecated | 2026-11-23 |  |  | 2027-01-22 | day | claude-opus-5-5 |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://platform.claude.com/docs/en/about-claude/model-deprecations"&#93; | {"deprecation&#95;date": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "lifecycle&#95;status": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "model&#95;name": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "retirement&#95;date": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "retirement&#95;date&#95;precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"} |
+| Anthropic | Claude Opus | Claude Opus 5.5 | claude-opus-5-5 | 5.5 | unclassified |  |  | unknown |  | active |  | 2027-09-22 | day |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://platform.claude.com/docs/en/about-claude/model-deprecations"&#93; | {"earliest&#95;retirement&#95;date": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "earliest&#95;retirement&#95;date&#95;precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "lifecycle&#95;status": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "model&#95;name": "https://platform.claude.com/docs/en/about-claude/model-deprecations"} |
+| Anthropic | Claude Sonnet | Claude Sonnet 4.5 | claude-sonnet-4-5-20250929 | 4.5 | snapshot |  |  | unknown |  | retired | 2026-09-30 |  |  | 2026-11-30 | day | claude-sonnet-5-5 |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://platform.claude.com/docs/en/about-claude/model-deprecations"&#93; | {"deprecation&#95;date": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "lifecycle&#95;status": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "model&#95;name": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "retirement&#95;date": "https://platform.claude.com/docs/en/about-claude/model-deprecations", "retirement&#95;date&#95;precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"} |
 
-## Claude Opus
-
-| Model ID | Model name | Version | Identifier type | Release type | Release date | Status | Deprecation notice | Earliest retirement | Retirement / shutdown | Replacement | Routing target | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| claude-opus-4-5-20251101 | Claude Opus 4.5 | 4.5 | snapshot | unknown | — | deprecated | 2026-11-23 | — | 2027-01-22 | claude-opus-5-5 | — | 1 |
-| claude-opus-5-5 | Claude Opus 5.5 | 5.5 | unclassified | unknown | — | active | — | 2027-09-22 | — | — | — | 1 |
-
-## Claude Sonnet
-
-| Model ID | Model name | Version | Identifier type | Release type | Release date | Status | Deprecation notice | Earliest retirement | Retirement / shutdown | Replacement | Routing target | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| claude-sonnet-4-5-20250929 | Claude Sonnet 4.5 | 4.5 | snapshot | unknown | — | retired | 2026-09-30 | — | 2026-11-30 | claude-sonnet-5-5 | — | 1 |
-
-## Sources
-
-1. <https://platform.claude.com/docs/en/about-claude/model-deprecations>
-
-For field-level evidence, refer to the [master JSON](../data/models.json).
+Source coverage: [`source_health.json`](../data/source_health.json).

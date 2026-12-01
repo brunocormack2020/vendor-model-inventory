@@ -1,29 +1,15 @@
 # OpenAI Model Inventory
 
-Generated from the master model inventory (`data/models.json`).
+Vendor-filtered equivalent of the All Models Excel sheet, generated from [`data/models.json`](../data/models.json).
 
 **Total model identifiers:** 3
 
-**Lifecycle status:** deprecated: 2, unknown: 1
+All columns and model records are included. Empty cells indicate missing values; earliest retirement is not a confirmed shutdown. Dates and lifecycle status are reported as recorded, including historical and retired models.
 
-A dash (—) means no value is documented in the inventory. An earliest retirement date is a lower bound, not a confirmed shutdown. Historical and retired models are retained. Month-only dates preserve vendor precision. Source coverage may be incomplete; see [`source_health.json`](../data/source_health.json).
+| vendor | family | model_name | model_id | version | identifier_type | release_date | release_date_precision | release_type | api_created_date | lifecycle_status | deprecation_date | earliest_retirement_date | earliest_retirement_date_precision | retirement_date | retirement_date_precision | replacement | routing_target | availability_note | first_discovered | last_updated | source_urls | evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| OpenAI | GPT | GPT-5 | gpt-5 | 5 | unclassified |  |  | unknown |  | deprecated | 2026-06-11 |  |  | 2026-12-11 | day | gpt-6.2-sol |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/deprecations"&#93; | {"deprecation&#95;date": "https://developers.openai.com/api/docs/deprecations", "lifecycle&#95;status": "https://developers.openai.com/api/docs/deprecations", "model&#95;name": "https://developers.openai.com/api/docs/deprecations", "replacement": "https://developers.openai.com/api/docs/deprecations", "retirement&#95;date": "https://developers.openai.com/api/docs/deprecations", "retirement&#95;date&#95;precision": "https://developers.openai.com/api/docs/deprecations"} |
+| OpenAI | GPT | GPT-5 mini | gpt-5-mini | 5 | unclassified |  |  | unknown |  | deprecated | 2026-06-11 |  |  | 2026-12-11 | day | gpt-6.1-terra |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/deprecations"&#93; | {"deprecation&#95;date": "https://developers.openai.com/api/docs/deprecations", "lifecycle&#95;status": "https://developers.openai.com/api/docs/deprecations", "model&#95;name": "https://developers.openai.com/api/docs/deprecations", "replacement": "https://developers.openai.com/api/docs/deprecations", "retirement&#95;date": "https://developers.openai.com/api/docs/deprecations", "retirement&#95;date&#95;precision": "https://developers.openai.com/api/docs/deprecations"} |
+| OpenAI | GPT Image | GPT-Image-2.6 Sunburst | gpt-image-2.6-sunburst | 2.6 | unclassified | 2026-11-04 | day | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/changelog"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/changelog", "release&#95;date": "https://developers.openai.com/api/docs/changelog", "release&#95;date&#95;precision": "https://developers.openai.com/api/docs/changelog"} |
 
-## GPT
-
-| Model ID | Model name | Version | Identifier type | Release type | Release date | Status | Deprecation notice | Earliest retirement | Retirement / shutdown | Replacement | Routing target | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| gpt-5 | GPT-5 | 5 | unclassified | unknown | — | deprecated | 2026-06-11 | — | 2026-12-11 | gpt-6.2-sol | — | 2 |
-| gpt-5-mini | GPT-5 mini | 5 | unclassified | unknown | — | deprecated | 2026-06-11 | — | 2026-12-11 | gpt-6.1-terra | — | 2 |
-
-## GPT Image
-
-| Model ID | Model name | Version | Identifier type | Release type | Release date | Status | Deprecation notice | Earliest retirement | Retirement / shutdown | Replacement | Routing target | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| gpt-image-2.6-sunburst | GPT-Image-2.6 Sunburst | 2.6 | unclassified | unknown | 2026-11-04 | unknown | — | — | — | — | — | 1 |
-
-## Sources
-
-1. <https://developers.openai.com/api/docs/changelog>
-2. <https://developers.openai.com/api/docs/deprecations>
-
-For field-level evidence, refer to the [master JSON](../data/models.json).
+Source coverage: [`source_health.json`](../data/source_health.json).

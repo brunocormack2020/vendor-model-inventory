@@ -1,25 +1,16 @@
 # Google Model Inventory
 
-Generated from the master model inventory (`data/models.json`).
+Vendor-filtered equivalent of the All Models Excel sheet, generated from [`data/models.json`](../data/models.json).
 
 **Total model identifiers:** 4
 
-**Lifecycle status:** active: 1, deprecated: 1, retired: 1, unknown: 1
+All columns and model records are included. Empty cells indicate missing values; earliest retirement is not a confirmed shutdown. Dates and lifecycle status are reported as recorded, including historical and retired models.
 
-A dash (—) means no value is documented in the inventory. An earliest retirement date is a lower bound, not a confirmed shutdown. Historical and retired models are retained. Month-only dates preserve vendor precision. Source coverage may be incomplete; see [`source_health.json`](../data/source_health.json).
+| vendor | family | model_name | model_id | version | identifier_type | release_date | release_date_precision | release_type | api_created_date | lifecycle_status | deprecation_date | earliest_retirement_date | earliest_retirement_date_precision | retirement_date | retirement_date_precision | replacement | routing_target | availability_note | first_discovered | last_updated | source_urls | evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Google | Gemini |  | gemini-2.5-pro | 2.5 | unclassified |  |  | unknown |  | deprecated | 2026-12-01 |  |  |  |  | gemini-3.8-flash | gemini-3.8-flash | Endpoint automatically reroutes; not an endpoint shutdown. | 2026-12-01 | 2026-12-01 | &#91;"https://aistudio.google.com/docs/changelog"&#93; | {"availability&#95;note": "https://aistudio.google.com/docs/changelog", "deprecation&#95;date": "https://aistudio.google.com/docs/changelog", "lifecycle&#95;status": "https://aistudio.google.com/docs/changelog", "replacement": "https://aistudio.google.com/docs/changelog", "routing&#95;target": "https://aistudio.google.com/docs/changelog"} |
+| Google | Gemini | Gemini 3 Pro Preview | gemini-3-pro-preview | 3 | unclassified | 2025-11-18 | day | preview |  | retired |  |  |  | 2026-03-09 | day | gemini-3.1-pro-preview |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://aistudio.google.com/docs/deprecations"&#93; | {"lifecycle&#95;status": "https://aistudio.google.com/docs/deprecations", "model&#95;name": "https://aistudio.google.com/docs/deprecations", "release&#95;date": "https://aistudio.google.com/docs/deprecations", "release&#95;date&#95;precision": "https://aistudio.google.com/docs/deprecations", "replacement": "https://aistudio.google.com/docs/deprecations", "retirement&#95;date": "https://aistudio.google.com/docs/deprecations", "retirement&#95;date&#95;precision": "https://aistudio.google.com/docs/deprecations"} |
+| Google | Gemini | Gemini 3.1 Flash-Lite | gemini-3.1-flash-lite | 3.1 | unclassified | 2026-05-07 | day | unknown |  | unknown |  | 2027-05-07 | day |  |  | gemini-3.5-flash-lite |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://aistudio.google.com/docs/deprecations"&#93; | {"earliest&#95;retirement&#95;date": "https://aistudio.google.com/docs/deprecations", "earliest&#95;retirement&#95;date&#95;precision": "https://aistudio.google.com/docs/deprecations", "model&#95;name": "https://aistudio.google.com/docs/deprecations", "release&#95;date": "https://aistudio.google.com/docs/deprecations", "release&#95;date&#95;precision": "https://aistudio.google.com/docs/deprecations", "replacement": "https://aistudio.google.com/docs/deprecations"} |
+| Google | Gemini | Gemini 4 Neon | gemini-4-neon | 4 | unclassified | 2026-11-18 | day | GA |  | active |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://aistudio.google.com/docs/deprecations"&#93; | {"lifecycle&#95;status": "https://aistudio.google.com/docs/deprecations", "model&#95;name": "https://aistudio.google.com/docs/deprecations", "release&#95;date": "https://aistudio.google.com/docs/deprecations", "release&#95;date&#95;precision": "https://aistudio.google.com/docs/deprecations", "release&#95;type": "https://aistudio.google.com/docs/deprecations"} |
 
-## Gemini
-
-| Model ID | Model name | Version | Identifier type | Release type | Release date | Status | Deprecation notice | Earliest retirement | Retirement / shutdown | Replacement | Routing target | Sources |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| gemini-2.5-pro | — | 2.5 | unclassified | unknown | — | deprecated | 2026-12-01 | — | — | gemini-3.8-flash | gemini-3.8-flash | 1 |
-| gemini-3-pro-preview | Gemini 3 Pro Preview | 3 | unclassified | preview | 2025-11-18 | retired | — | — | 2026-03-09 | gemini-3.1-pro-preview | — | 2 |
-| gemini-3.1-flash-lite | Gemini 3.1 Flash-Lite | 3.1 | unclassified | unknown | 2026-05-07 | unknown | — | 2027-05-07 | — | gemini-3.5-flash-lite | — | 2 |
-| gemini-4-neon | Gemini 4 Neon | 4 | unclassified | GA | 2026-11-18 | active | — | — | — | — | — | 2 |
-
-## Sources
-
-1. <https://aistudio.google.com/docs/changelog>
-2. <https://aistudio.google.com/docs/deprecations>
-
-For field-level evidence, refer to the [master JSON](../data/models.json).
+Source coverage: [`source_health.json`](../data/source_health.json).

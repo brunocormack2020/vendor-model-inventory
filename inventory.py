@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen, build_opener, HTTPRedirectHandler
 from urllib.parse import urlencode
 from vendor_markdown import write_vendor_reports
+from inventory_schema import FIELDS, export_value
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
@@ -24,7 +25,6 @@ API_DOCS = {
     'Anthropic': 'https://platform.claude.com/docs/en/api/models/list',
     'Google': 'https://ai.google.dev/api/models',
 }
-FIELDS = ['vendor','family','model_name','model_id','version','identifier_type','release_date','release_date_precision','release_type','api_created_date','lifecycle_status','deprecation_date','earliest_retirement_date','earliest_retirement_date_precision','retirement_date','retirement_date_precision','replacement','routing_target','availability_note','first_discovered','last_updated','source_urls','evidence']
 ID = re.compile(r'^[a-zA-Z0-9][a-zA-Z0-9._-]{1,150}$')
 PREFIX = {'OpenAI': r'^(?:gpt-|chatgpt-|o\d(?:-|$)|codex-|text-embedding-|text-|dall-e-|whisper-|tts-|davinci-|babbage-|curie-|ada-|omni-moderation-|sora-|computer-use-|chat-latest$)', 'Anthropic': r'^claude-', 'Google': r'^(?:gemini-|gemma-|imagen-|veo-|embedding-|text-embedding-|aqa$|learnlm-|lyria-|genie-|nano-banana-|palm-|gemini$)'}
 
@@ -284,11 +284,10 @@ def merge(store, updates, source, today):
 
 def export(records, directory=DATA):
     ordered=sorted(records.values(),key=lambda r:(r['vendor'],r.get('family',''),r['model_id']))
-    def flat(r): return {k:json.dumps(r.get(k),ensure_ascii=False,sort_keys=True) if isinstance(r.get(k),(dict,list)) else r.get(k,'') for k in FIELDS}
     write_json(directory/'models.json',ordered)
     with (directory/'models.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=FIELDS); w.writeheader()
-        for r in ordered: w.writerow({k:("'"+v if isinstance(v,str) and v.startswith(('=','+','-','@','\t','\r')) else v) for k,v in flat(r).items()})
+        for r in ordered: w.writerow({k:export_value(r,k) for k in FIELDS})
     return ordered
 
 def excel(records, path):
@@ -297,12 +296,7 @@ def excel(records, path):
     from openpyxl.utils import get_column_letter
     wb=Workbook(); ws=wb.active; ws.title='All Models'; ws.append(FIELDS)
     for r in records:
-        values=[]
-        for k in FIELDS:
-            v=r.get(k,''); v=json.dumps(v,ensure_ascii=False,sort_keys=True) if isinstance(v,(list,dict)) else v
-            if isinstance(v,str) and v.startswith(('=','+','-','@','\t','\r')): v="'"+v
-            values.append(v)
-        ws.append(values)
+        ws.append([export_value(r,k) for k in FIELDS])
     for cell in ws[1]: cell.font=Font(bold=True,color='FFFFFF'); cell.fill=PatternFill('solid',fgColor='17365D'); cell.alignment=Alignment(wrap_text=True)
     ws.freeze_panes='D2'; ws.auto_filter.ref=ws.dimensions
     for i,k in enumerate(FIELDS,1): ws.column_dimensions[get_column_letter(i)].width=45 if k in ('model_id','replacement','source_urls','evidence','availability_note') else max(18,min(30,len(k)+3))
