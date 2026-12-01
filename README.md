@@ -41,6 +41,22 @@ python -m venv .venv
 
 The CSV is immediately usable in Excel without installing dependencies. The optional XLSX export writes a filterable All Models sheet. JSON and CSV are canonical tracked outputs; XLSX is generated on demand to avoid daily binary churn.
 
+## Vendor Markdown reports
+
+Every refresh regenerates the following reports, grouped by model family, with counts, lifecycle dates, replacement/routing details and official source references:
+
+- [OpenAI](reports/openai.md)
+- [Anthropic (Claude)](reports/anthropic.md)
+- [Google](reports/google.md)
+
+To regenerate all three from the existing JSON inventory without querying vendors or requiring API keys:
+
+```powershell
+.\.venv\Scripts\python.exe inventory.py markdown
+```
+
+The reports are deterministic derived outputs, committed by the daily workflow along with JSON and CSV. Unknown dates are shown as a dash, and earliest retirement dates are not treated as confirmed shutdowns.
+
 ## Create the GitHub repository
 
 Use a new private repository in your account. If using GitHub CLI, after authenticating (`gh auth login`) run these commands in the extracted project root:
@@ -64,6 +80,7 @@ Open **Actions → Refresh vendor model inventory → Run workflow** and inspect
 |---|---|
 | `data/models.json` | Canonical record list including field provenance |
 | `data/models.csv` | Excel-compatible flat inventory |
+| `reports/{openai,anthropic,google}.md` | Vendor-specific Markdown inventories |
 | `data/changes.json` | Append-only field changes and release-note change signals |
 | `data/source_health.json` | Latest source outcomes, record counts, and release-note fingerprints |
 | `data/reviewed_evidence.json` | Reviewed official release dates and immutable identity metadata |

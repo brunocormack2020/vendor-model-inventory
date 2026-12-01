@@ -5,6 +5,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen, build_opener, HTTPRedirectHandler
 from urllib.parse import urlencode
+from vendor_markdown import write_vendor_reports
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data'
@@ -350,13 +351,16 @@ def refresh(vendors, docs_only=False):
     history=load(DATA/'changes.json',[]); history.extend(events+changed_docs)
     write_json(DATA/'changes.json',history); write_json(DATA/'source_health.json',health)
     ordered=export(store)
+    write_vendor_reports(ordered, ROOT / 'reports')
     print(f'{len(ordered)} model records; {len(events)} changed; {len(failures)} source failures')
     return 1 if failures else 0
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('command',choices=['refresh','status','excel']); p.add_argument('--vendors',nargs='+',choices=['OpenAI','Anthropic','Google'],default=['OpenAI','Anthropic','Google']); p.add_argument('--docs-only',action='store_true'); p.add_argument('--output',default='vendor-model-inventory.xlsx'); a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('command',choices=['refresh','status','excel','markdown']); p.add_argument('--vendors',nargs='+',choices=['OpenAI','Anthropic','Google'],default=['OpenAI','Anthropic','Google']); p.add_argument('--docs-only',action='store_true'); p.add_argument('--output',default='vendor-model-inventory.xlsx'); a=p.parse_args()
     if a.command=='refresh': return refresh(a.vendors,a.docs_only)
     records=load(DATA/'models.json',[])
+    if a.command=='markdown':
+        write_vendor_reports(records, ROOT / 'reports'); print('Generated reports/openai.md, reports/anthropic.md, reports/google.md'); return 0
     if a.command=='excel': excel(records,Path(a.output)); return 0
     for vendor in a.vendors: print(vendor, sum(r['vendor']==vendor for r in records))
     print(json.dumps(load(DATA/'source_health.json',{}),indent=2)); return 0
