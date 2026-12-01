@@ -88,7 +88,7 @@ Open **Actions → Refresh vendor model inventory → Run workflow** and inspect
 | `.github/workflows/refresh.yml` | Daily GitHub Actions workflow |
 | `tests/test_inventory.py` | Offline fixture-based tests |
 
-The initial files contain **a small verified sample**, not a completed inventory. Run the refresh to populate available documentation and API records. The sample has a review date of December 1, 2026. Source health initially has no live run results.
+The repository inventory was synchronized from the user's documentation-only CSV export (329 model identifiers: OpenAI 202, Anthropic 38, Google 89). The three Markdown files preserve every CSV row and all 23 fields. This is an inventory snapshot, not a claim of exhaustive vendor coverage. Empty CSV fields remain undocumented; the CSV does not contain source-health or change-history files, so these are retained independently. Subsequent refreshes use the synchronized master JSON.
 
 ## Source strategy
 
