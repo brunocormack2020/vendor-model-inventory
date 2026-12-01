@@ -1,0 +1,261 @@
+[
+  {
+    "deprecation_date": "2026-11-23",
+    "evidence": {
+      "deprecation_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "model_name": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    "family": "Claude Opus",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "snapshot",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "deprecated",
+    "model_id": "claude-opus-4-5-20251101",
+    "model_name": "Claude Opus 4.5",
+    "release_type": "unknown",
+    "replacement": "claude-opus-5-5",
+    "retirement_date": "2027-01-22",
+    "retirement_date_precision": "day",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    ],
+    "vendor": "Anthropic",
+    "version": "4.5"
+  },
+  {
+    "earliest_retirement_date": "2027-09-22",
+    "earliest_retirement_date_precision": "day",
+    "evidence": {
+      "earliest_retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "earliest_retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "model_name": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    "family": "Claude Opus",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "active",
+    "model_id": "claude-opus-5-5",
+    "model_name": "Claude Opus 5.5",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    ],
+    "vendor": "Anthropic",
+    "version": "5.5"
+  },
+  {
+    "deprecation_date": "2026-09-30",
+    "evidence": {
+      "deprecation_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "model_name": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    },
+    "family": "Claude Sonnet",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "snapshot",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "retired",
+    "model_id": "claude-sonnet-4-5-20250929",
+    "model_name": "Claude Sonnet 4.5",
+    "release_type": "unknown",
+    "replacement": "claude-sonnet-5-5",
+    "retirement_date": "2026-11-30",
+    "retirement_date_precision": "day",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+    ],
+    "vendor": "Anthropic",
+    "version": "4.5"
+  },
+  {
+    "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
+    "deprecation_date": "2026-12-01",
+    "evidence": {
+      "availability_note": "https://aistudio.google.com/docs/changelog",
+      "deprecation_date": "https://aistudio.google.com/docs/changelog",
+      "lifecycle_status": "https://aistudio.google.com/docs/changelog",
+      "replacement": "https://aistudio.google.com/docs/changelog",
+      "routing_target": "https://aistudio.google.com/docs/changelog"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "deprecated",
+    "model_id": "gemini-2.5-pro",
+    "release_type": "unknown",
+    "replacement": "gemini-3.8-flash",
+    "routing_target": "gemini-3.8-flash",
+    "source_urls": [
+      "https://aistudio.google.com/docs/changelog"
+    ],
+    "vendor": "Google",
+    "version": "2.5"
+  },
+  {
+    "evidence": {
+      "lifecycle_status": "https://aistudio.google.com/docs/deprecations",
+      "model_name": "https://aistudio.google.com/docs/deprecations",
+      "release_date": "https://aistudio.google.com/docs/deprecations",
+      "release_date_precision": "https://aistudio.google.com/docs/deprecations",
+      "replacement": "https://aistudio.google.com/docs/deprecations",
+      "retirement_date": "https://aistudio.google.com/docs/deprecations",
+      "retirement_date_precision": "https://aistudio.google.com/docs/deprecations"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "retired",
+    "model_id": "gemini-3-pro-preview",
+    "model_name": "Gemini 3 Pro Preview",
+    "release_date": "2025-11-18",
+    "release_date_precision": "day",
+    "release_type": "preview",
+    "replacement": "gemini-3.1-pro-preview",
+    "retirement_date": "2026-03-09",
+    "retirement_date_precision": "day",
+    "source_urls": [
+      "https://aistudio.google.com/docs/deprecations"
+    ],
+    "vendor": "Google",
+    "version": "3"
+  },
+  {
+    "earliest_retirement_date": "2027-05-07",
+    "earliest_retirement_date_precision": "day",
+    "evidence": {
+      "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations",
+      "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations",
+      "model_name": "https://aistudio.google.com/docs/deprecations",
+      "release_date": "https://aistudio.google.com/docs/deprecations",
+      "release_date_precision": "https://aistudio.google.com/docs/deprecations",
+      "replacement": "https://aistudio.google.com/docs/deprecations"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "unknown",
+    "model_id": "gemini-3.1-flash-lite",
+    "model_name": "Gemini 3.1 Flash-Lite",
+    "release_date": "2026-05-07",
+    "release_date_precision": "day",
+    "release_type": "unknown",
+    "replacement": "gemini-3.5-flash-lite",
+    "source_urls": [
+      "https://aistudio.google.com/docs/deprecations"
+    ],
+    "vendor": "Google",
+    "version": "3.1"
+  },
+  {
+    "evidence": {
+      "lifecycle_status": "https://aistudio.google.com/docs/deprecations",
+      "model_name": "https://aistudio.google.com/docs/deprecations",
+      "release_date": "https://aistudio.google.com/docs/deprecations",
+      "release_date_precision": "https://aistudio.google.com/docs/deprecations",
+      "release_type": "https://aistudio.google.com/docs/deprecations"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "active",
+    "model_id": "gemini-4-neon",
+    "model_name": "Gemini 4 Neon",
+    "release_date": "2026-11-18",
+    "release_date_precision": "day",
+    "release_type": "GA",
+    "source_urls": [
+      "https://aistudio.google.com/docs/deprecations"
+    ],
+    "vendor": "Google",
+    "version": "4"
+  },
+  {
+    "deprecation_date": "2026-06-11",
+    "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations",
+      "lifecycle_status": "https://developers.openai.com/api/docs/deprecations",
+      "model_name": "https://developers.openai.com/api/docs/deprecations",
+      "replacement": "https://developers.openai.com/api/docs/deprecations",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations"
+    },
+    "family": "GPT",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "deprecated",
+    "model_id": "gpt-5",
+    "model_name": "GPT-5",
+    "release_type": "unknown",
+    "replacement": "gpt-6.2-sol",
+    "retirement_date": "2026-12-11",
+    "retirement_date_precision": "day",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations"
+    ],
+    "vendor": "OpenAI",
+    "version": "5"
+  },
+  {
+    "deprecation_date": "2026-06-11",
+    "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations",
+      "lifecycle_status": "https://developers.openai.com/api/docs/deprecations",
+      "model_name": "https://developers.openai.com/api/docs/deprecations",
+      "replacement": "https://developers.openai.com/api/docs/deprecations",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations"
+    },
+    "family": "GPT",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "deprecated",
+    "model_id": "gpt-5-mini",
+    "model_name": "GPT-5 mini",
+    "release_type": "unknown",
+    "replacement": "gpt-6.1-terra",
+    "retirement_date": "2026-12-11",
+    "retirement_date_precision": "day",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations"
+    ],
+    "vendor": "OpenAI",
+    "version": "5"
+  },
+  {
+    "evidence": {
+      "model_name": "https://developers.openai.com/api/docs/changelog",
+      "release_date": "https://developers.openai.com/api/docs/changelog",
+      "release_date_precision": "https://developers.openai.com/api/docs/changelog"
+    },
+    "family": "GPT Image",
+    "first_discovered": "2026-12-01",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-01",
+    "lifecycle_status": "unknown",
+    "model_id": "gpt-image-2.6-sunburst",
+    "model_name": "GPT-Image-2.6 Sunburst",
+    "release_date": "2026-11-04",
+    "release_date_precision": "day",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/changelog"
+    ],
+    "vendor": "OpenAI",
+    "version": "2.6"
+  }
+]

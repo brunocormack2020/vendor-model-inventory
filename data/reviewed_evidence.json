@@ -1,0 +1,15 @@
+[
+  {
+    "model_id": "gpt-image-2.6-sunburst",
+    "release_date": "2026-11-04",
+    "release_date_precision": "day",
+    "source_url": "https://developers.openai.com/api/docs/changelog",
+    "vendor": "OpenAI"
+  },
+  {
+    "model_id": "gemini-4-neon",
+    "release_type": "GA",
+    "source_url": "https://aistudio.google.com/docs/changelog",
+    "vendor": "Google"
+  }
+]
