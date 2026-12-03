@@ -1124,13 +1124,13 @@
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "retired",
     "model_id": "gemini-2.0-flash-live-001",
     "release_date": "2025-04-09",
     "release_date_precision": "day",
     "release_type": "unknown",
-    "replacement": "gemini-3.8-live",
+    "replacement": "gemini-4-live",
     "retirement_date": "2025-12-09",
     "retirement_date_precision": "day",
     "source_urls": [
@@ -1200,6 +1200,8 @@
   },
   {
     "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "availability_note": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
@@ -1222,6 +1224,8 @@
     "release_date_precision": "day",
     "release_type": "unknown",
     "replacement": "gemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "routing_target": "gemini-3.5-flash-lite",
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md"
@@ -1287,6 +1291,8 @@
     "version": "2.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1307,6 +1313,8 @@
     "release_date": "2025-07-22",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1357,14 +1365,14 @@
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "unknown",
     "model_id": "gemini-2.5-flash-native-audio-preview-12-2025",
     "model_name": "Gemini 2.5 Flash Live",
     "release_date": "2025-12-12",
     "release_date_precision": "day",
     "release_type": "preview",
-    "replacement": "gemini-3.8-live",
+    "replacement": "gemini-4-live",
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1461,6 +1469,8 @@
   {
     "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
     "deprecation_date": "2026-12-01",
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "availability_note": "https://aistudio.google.com/docs/changelog",
       "deprecation_date": "https://aistudio.google.com/docs/changelog",
@@ -1484,6 +1494,8 @@
     "release_date_precision": "day",
     "release_type": "unknown",
     "replacement": "gemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "routing_target": "gemini-3.8-flash",
     "source_urls": [
       "https://aistudio.google.com/docs/changelog",
@@ -1607,6 +1619,8 @@
     "version": "2.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1630,6 +1644,8 @@
     "release_date_precision": "day",
     "release_type": "preview",
     "replacement": "gemini-3.6-flash",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1638,6 +1654,8 @@
     "version": "3"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1658,6 +1676,8 @@
     "release_date": "2026-05-28",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1726,6 +1746,8 @@
     "version": "3"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1748,6 +1770,8 @@
     "release_date_precision": "day",
     "release_type": "unknown",
     "replacement": "gemini-nano-banana-2.1",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1814,6 +1838,8 @@
     "version": "3.1"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1834,6 +1860,8 @@
     "release_date": "2026-06-30",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1873,6 +1901,8 @@
     "version": "3.1"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1888,14 +1918,16 @@
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "active",
     "model_id": "gemini-3.1-flash-live-preview",
     "model_name": "Gemini 3.1 Flash Live",
     "release_date": "2026-03-11",
     "release_date_precision": "day",
     "release_type": "preview",
-    "replacement": "gemini-3.8-live",
+    "replacement": "gemini-4-live",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1934,6 +1966,8 @@
     "version": "3.1"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -1955,6 +1989,8 @@
     "release_date": "2026-02-19",
     "release_date_precision": "day",
     "release_type": "preview",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -1964,6 +2000,8 @@
   },
   {
     "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "availability_note": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
@@ -1986,6 +2024,8 @@
     "release_date_precision": "day",
     "release_type": "unknown",
     "replacement": "gemini-3.6-flash (gemini-3.5-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.6-flash)",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "routing_target": "gemini-3.6-flash",
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md"
@@ -1994,6 +2034,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2014,6 +2056,8 @@
     "release_date": "2026-07-21",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2022,6 +2066,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2030,19 +2076,23 @@
       "release_date": "https://aistudio.google.com/docs/deprecations.md",
       "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
       "release_type": "https://aistudio.google.com/docs/deprecations.md",
+      "replacement": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
     },
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "active",
     "model_id": "gemini-3.5-live-translate-preview",
     "model_name": "Gemini 3.5 Live Translate",
     "release_date": "2026-06",
     "release_date_precision": "month",
     "release_type": "preview",
+    "replacement": "gemini-4-live-translate",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2051,6 +2101,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2071,6 +2123,8 @@
     "release_date": "2026-08",
     "release_date_precision": "month",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2079,6 +2133,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2099,6 +2155,8 @@
     "release_date": "2026-08",
     "release_date_precision": "month",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2107,6 +2165,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2127,6 +2187,8 @@
     "release_date": "2026-07-21",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2136,6 +2198,8 @@
   },
   {
     "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "availability_note": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
@@ -2158,6 +2222,8 @@
     "release_date_precision": "day",
     "release_type": "unknown",
     "replacement": "gemini-3.8-flash (gemini-3.7-flash is no longer available in Google AI Studio; the endpoint is not shutting down and automatically routes API requests to gemini-3.8-flash)",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "routing_target": "gemini-3.8-flash",
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md"
@@ -2166,6 +2232,8 @@
     "version": "3.7"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2186,6 +2254,8 @@
     "release_date": "2026-09-02",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2194,6 +2264,8 @@
     "version": "3.8"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2214,6 +2286,8 @@
     "release_date": "2026-09-22",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2222,6 +2296,8 @@
     "version": "3.8"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2242,6 +2318,8 @@
     "release_date": "2026-09-22",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2250,6 +2328,8 @@
     "version": "3.8"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2257,19 +2337,23 @@
       "model_name": "https://aistudio.google.com/docs/models.md",
       "release_date": "https://aistudio.google.com/docs/deprecations.md",
       "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "replacement": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
     },
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "active",
     "model_id": "gemini-3.8-live",
     "model_name": "Gemini 3.8 Live",
     "release_date": "2026-09-15",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "replacement": "gemini-4-live",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2278,6 +2362,8 @@
     "version": "3.8"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2285,19 +2371,23 @@
       "model_name": "https://aistudio.google.com/docs/models.md",
       "release_date": "https://aistudio.google.com/docs/deprecations.md",
       "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "replacement": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
     },
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "active",
     "model_id": "gemini-3.8-live-extended-thinking",
     "model_name": "Gemini 3.8 Live Extended Thinking",
     "release_date": "2026-09-15",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "replacement": "gemini-4-live",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2306,26 +2396,36 @@
     "version": "3.8"
   },
   {
+    "availability_note": "Endpoint automatically reroutes; not an endpoint shutdown.",
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
+      "availability_note": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
       "lifecycle_status": "https://aistudio.google.com/docs/deprecations.md",
       "model_name": "https://aistudio.google.com/docs/models.md",
       "release_date": "https://aistudio.google.com/docs/deprecations.md",
       "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "replacement": "https://aistudio.google.com/docs/deprecations.md",
       "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
-      "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
+      "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "routing_target": "https://aistudio.google.com/docs/deprecations.md"
     },
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
-    "lifecycle_status": "active",
+    "last_updated": "2026-12-03",
+    "lifecycle_status": "deprecated",
     "model_id": "gemini-4-argon",
     "model_name": "Gemini 4 Argon",
     "release_date": "2026-10-13",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "replacement": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+    "retirement_date": null,
+    "retirement_date_precision": null,
+    "routing_target": "gemini-4-carbon",
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2334,6 +2434,8 @@
     "version": "4"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2354,6 +2456,8 @@
     "release_date": "2026-11-10",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2362,6 +2466,8 @@
     "version": "4"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2382,6 +2488,8 @@
     "release_date": "2026-11-12",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2390,6 +2498,72 @@
     "version": "4"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
+    "evidence": {
+      "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
+      "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "lifecycle_status": "https://aistudio.google.com/docs/deprecations.md",
+      "model_name": "https://aistudio.google.com/docs/models.md",
+      "release_date": "https://aistudio.google.com/docs/deprecations.md",
+      "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
+      "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-03",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-03",
+    "lifecycle_status": "active",
+    "model_id": "gemini-4-live",
+    "model_name": "Gemini 4 Live",
+    "release_date": "2026-12-02",
+    "release_date_precision": "day",
+    "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
+    "source_urls": [
+      "https://aistudio.google.com/docs/deprecations.md",
+      "https://aistudio.google.com/docs/models.md"
+    ],
+    "vendor": "Google",
+    "version": "4"
+  },
+  {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
+    "evidence": {
+      "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
+      "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "lifecycle_status": "https://aistudio.google.com/docs/deprecations.md",
+      "model_name": "https://aistudio.google.com/docs/models.md",
+      "release_date": "https://aistudio.google.com/docs/deprecations.md",
+      "release_date_precision": "https://aistudio.google.com/docs/deprecations.md",
+      "retirement_date": "https://aistudio.google.com/docs/deprecations.md",
+      "retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md"
+    },
+    "family": "Gemini",
+    "first_discovered": "2026-12-03",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-03",
+    "lifecycle_status": "active",
+    "model_id": "gemini-4-live-translate",
+    "model_name": "Gemini 4 Live Translate",
+    "release_date": "2026-12-02",
+    "release_date_precision": "day",
+    "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
+    "source_urls": [
+      "https://aistudio.google.com/docs/deprecations.md",
+      "https://aistudio.google.com/docs/models.md"
+    ],
+    "vendor": "Google",
+    "version": "4"
+  },
+  {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2411,6 +2585,8 @@
     "release_date": "2026-11-18",
     "release_date_precision": "day",
     "release_type": "GA",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/changelog",
       "https://aistudio.google.com/docs/deprecations",
@@ -2421,6 +2597,8 @@
     "version": "4"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2441,6 +2619,8 @@
     "release_date": "2026-11-11",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2461,13 +2641,13 @@
     "family": "Gemini",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-03",
     "lifecycle_status": "retired",
     "model_id": "gemini-live-2.5-flash-preview",
     "release_date": "2025-06-17",
     "release_date_precision": "day",
     "release_type": "preview",
-    "replacement": "gemini-3.8-live",
+    "replacement": "gemini-4-live",
     "retirement_date": "2025-12-09",
     "retirement_date_precision": "day",
     "source_urls": [
@@ -2477,6 +2657,8 @@
     "version": "2.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2497,6 +2679,8 @@
     "release_date": "2026-10-06",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2534,6 +2718,8 @@
     "version": "1.1"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2554,6 +2740,8 @@
     "release_date": "2026-11-05",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2648,6 +2836,8 @@
     "version": "1.6"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2669,6 +2859,8 @@
     "release_date": "2026-07-30",
     "release_date_precision": "day",
     "release_type": "preview",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2677,6 +2869,8 @@
     "version": "2"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2696,6 +2890,8 @@
     "release_date": "2026-07-30",
     "release_date_precision": "day",
     "release_type": "preview",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md"
     ],
@@ -2732,6 +2928,8 @@
     "version": "001"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2752,6 +2950,8 @@
     "release_date": "2026-04-22",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -2833,6 +3033,8 @@
     "version": "03"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -2853,6 +3055,8 @@
     "release_date": "2026-11-19",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -3040,6 +3244,8 @@
     "version": "4.0"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -3061,6 +3267,8 @@
     "release_date": "2026-03-25",
     "release_date_precision": "day",
     "release_type": "preview",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -3069,6 +3277,8 @@
     "version": "3"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -3092,6 +3302,8 @@
     "release_date_precision": "day",
     "release_type": "preview",
     "replacement": "lyria-3.5",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -3100,6 +3312,8 @@
     "version": "3"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -3120,6 +3334,8 @@
     "release_date": "2026-09-03",
     "release_date_precision": "day",
     "release_type": "unknown",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"
@@ -3128,6 +3344,8 @@
     "version": "3.5"
   },
   {
+    "earliest_retirement_date": null,
+    "earliest_retirement_date_precision": null,
     "evidence": {
       "earliest_retirement_date": "https://aistudio.google.com/docs/deprecations.md",
       "earliest_retirement_date_precision": "https://aistudio.google.com/docs/deprecations.md",
@@ -3149,6 +3367,8 @@
     "release_date": "2025-05-20",
     "release_date_precision": "day",
     "release_type": "preview",
+    "retirement_date": null,
+    "retirement_date_precision": null,
     "source_urls": [
       "https://aistudio.google.com/docs/deprecations.md",
       "https://aistudio.google.com/docs/models.md"

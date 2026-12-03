@@ -1,1 +1,222 @@
-[]
+[
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": "gemini-3.8-live"
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-2.0-flash-live-001",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": "gemini-3.8-live"
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-2.5-flash-native-audio-preview-12-2025",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": "gemini-3.8-live"
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-3.1-flash-live-preview",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live-translate",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-3.5-live-translate-preview",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-3.8-live",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-3.8-live-extended-thinking",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "availability_note": {
+        "after": "Endpoint automatically reroutes; not an endpoint shutdown.",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "deprecated",
+        "before": "active"
+      },
+      "replacement": {
+        "after": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+        "before": null
+      },
+      "routing_target": {
+        "after": "gemini-4-carbon",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-4-argon",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-4-live",
+        "before": "gemini-3.8-live"
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-live-2.5-flash-preview",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-03",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-4-live",
+        "before": null
+      },
+      "model_name": {
+        "after": "Gemini 4 Live",
+        "before": null
+      },
+      "release_date": {
+        "after": "2026-12-02",
+        "before": null
+      },
+      "release_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "4",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-4-live",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-03",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-4-live-translate",
+        "before": null
+      },
+      "model_name": {
+        "after": "Gemini 4 Live Translate",
+        "before": null
+      },
+      "release_date": {
+        "after": "2026-12-02",
+        "before": null
+      },
+      "release_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "4",
+        "before": null
+      }
+    },
+    "date": "2026-12-03",
+    "model_id": "gemini-4-live-translate",
+    "vendor": "Google"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-03",
+    "sha256": "0e8f1e40f0fc0636e7e702b3e28be5a8ffb3d4b31f68accb38cac80a4649198e",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-03",
+    "sha256": "84dab052c021a9cd5c9b99123345c5e0f3d361d62460f3593e4dd086dabe5a11",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-03",
+    "sha256": "7121035757a4c67bf6bec6142a5b1e51e592cd0085d42438ee151c4d9fe2be3e",
+    "source": "https://aistudio.google.com/docs/changelog.md"
+  }
+]
