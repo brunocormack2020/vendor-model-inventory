@@ -218,5 +218,23 @@
     "date": "2026-12-03",
     "sha256": "7121035757a4c67bf6bec6142a5b1e51e592cd0085d42438ee151c4d9fe2be3e",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-04",
+    "sha256": "83795dac26a55cd188eb7529fcfa0c761770f2a2b572ea1c7f6bff4bd22685cf",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-04",
+    "sha256": "83802479fd827dcb2cff6e4a5fca4d4cb137ee7c934692878642e9d41042bad5",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-04",
+    "sha256": "9fa65aa19385aba2411755177b148f64d6273732283677c16c8a2e2707dd173c",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
