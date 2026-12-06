@@ -236,5 +236,11 @@
     "date": "2026-12-04",
     "sha256": "9fa65aa19385aba2411755177b148f64d6273732283677c16c8a2e2707dd173c",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-06",
+    "sha256": "48f396a75b188d8eb9dac3c9518b9846f93b164c7902463ec0e32efa43b30e62",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
   }
 ]

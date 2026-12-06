@@ -50,7 +50,7 @@
     "status": "ok"
   },
   "openai_release_notes": {
-    "sha256": "83795dac26a55cd188eb7529fcfa0c761770f2a2b572ea1c7f6bff4bd22685cf",
+    "sha256": "48f396a75b188d8eb9dac3c9518b9846f93b164c7902463ec0e32efa43b30e62",
     "source": "https://developers.openai.com/api/docs/changelog.md",
     "status": "ok"
   }
