@@ -10,7 +10,7 @@
     "status": "ok"
   },
   "anthropic_release_notes": {
-    "sha256": "83802479fd827dcb2cff6e4a5fca4d4cb137ee7c934692878642e9d41042bad5",
+    "sha256": "f6b3b5dd52c1bf0ce9914b2bf51010a9dac8405fc3a2ad27b9bca436bf6789fe",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md",
     "status": "ok"
   },
@@ -20,17 +20,17 @@
     "status": "skipped"
   },
   "google_catalog": {
-    "records": 71,
+    "records": 73,
     "source": "https://aistudio.google.com/docs/models.md",
     "status": "ok"
   },
   "google_lifecycle": {
-    "records": 94,
+    "records": 95,
     "source": "https://aistudio.google.com/docs/deprecations.md",
     "status": "ok"
   },
   "google_release_notes": {
-    "sha256": "0ca51475b4601f253f9c6087f1a588ff4b38a935fc6d9fd5de0c2d99d554cc0c",
+    "sha256": "74df7147d88fcf3c4a898f55d75d160a5884ba5c1e85a7145f5438fc704ff3bc",
     "source": "https://aistudio.google.com/docs/changelog.md",
     "status": "ok"
   },

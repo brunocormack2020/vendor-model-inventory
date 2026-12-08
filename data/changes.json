@@ -254,5 +254,197 @@
     "date": "2026-12-08",
     "sha256": "0ca51475b4601f253f9c6087f1a588ff4b38a935fc6d9fd5de0c2d99d554cc0c",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "gemini-2.0-flash-preview-image-generation",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "gemini-2.5-flash-image-preview",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "gemini-3.1-flash-image",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "gemini-3.1-flash-image-preview",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-3.0-generate-002",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-4.0-fast-generate-001",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-4.0-generate-001",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-4.0-generate-preview-06-06",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-4.0-ultra-generate-001",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-nano-banana-3",
+        "before": "gemini-nano-banana-2.1"
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "imagen-4.0-ultra-generate-preview-06-06",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "earliest_retirement_date": {
+        "after": "2026-12-15",
+        "before": null
+      },
+      "earliest_retirement_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "replacement": {
+        "after": "None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see [lyria-3.5](/docs/models/lyria-3.5) and [lyria-3-clip-preview](/docs/models/lyria-3-clip-preview).)",
+        "before": null
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "lyria-realtime-exp",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-08",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-nano-banana-3",
+        "before": null
+      },
+      "model_name": {
+        "after": "Nano Banana 3",
+        "before": null
+      },
+      "release_date": {
+        "after": "2026-12-08",
+        "before": null
+      },
+      "release_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "3",
+        "before": null
+      }
+    },
+    "date": "2026-12-08",
+    "model_id": "gemini-nano-banana-3",
+    "vendor": "Google"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-08",
+    "sha256": "f6b3b5dd52c1bf0ce9914b2bf51010a9dac8405fc3a2ad27b9bca436bf6789fe",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-08",
+    "sha256": "74df7147d88fcf3c4a898f55d75d160a5884ba5c1e85a7145f5438fc704ff3bc",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
