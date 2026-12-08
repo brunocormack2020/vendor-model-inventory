@@ -242,5 +242,17 @@
     "date": "2026-12-06",
     "sha256": "48f396a75b188d8eb9dac3c9518b9846f93b164c7902463ec0e32efa43b30e62",
     "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-08",
+    "sha256": "69d6889c549d6662b0647346264903e6f570f1bad058b3532e372d042a304eb4",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-08",
+    "sha256": "0ca51475b4601f253f9c6087f1a588ff4b38a935fc6d9fd5de0c2d99d554cc0c",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
