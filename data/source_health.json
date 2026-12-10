@@ -10,7 +10,7 @@
     "status": "ok"
   },
   "anthropic_release_notes": {
-    "sha256": "f6b3b5dd52c1bf0ce9914b2bf51010a9dac8405fc3a2ad27b9bca436bf6789fe",
+    "sha256": "22d4b5fa29c18d733fb8f14b4ed9f3d31b7f90f9a0a8a88da20065fc22b9b22e",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md",
     "status": "ok"
   },
@@ -30,7 +30,7 @@
     "status": "ok"
   },
   "google_release_notes": {
-    "sha256": "74df7147d88fcf3c4a898f55d75d160a5884ba5c1e85a7145f5438fc704ff3bc",
+    "sha256": "445f5baacc09b906bc009cc9de6a6d0529dfc3231f18ba04389c34b44e091cc9",
     "source": "https://aistudio.google.com/docs/changelog.md",
     "status": "ok"
   },
