@@ -458,5 +458,186 @@
     "date": "2026-12-10",
     "sha256": "445f5baacc09b906bc009cc9de6a6d0529dfc3231f18ba04389c34b44e091cc9",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-transcribe-1",
+        "before": null
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "gemini-3.5-transcribe",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "gemini-transcribe-live-1",
+        "before": null
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "gemini-3.5-transcribe-live",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "unknown"
+      },
+      "replacement": {
+        "after": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
+        "before": "gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash)"
+      },
+      "retirement_date": {
+        "after": "2026-12-10",
+        "before": null
+      },
+      "retirement_date_precision": {
+        "after": "day",
+        "before": null
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "gemini-omni-1.1-flash",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)",
+        "before": "[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation)"
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "dall-e-2",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation.md)",
+        "before": "[Image generation guide](https://developers.openai.com/api/docs/guides/image-generation)"
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "dall-e-3",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-11",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-transcribe-1",
+        "before": null
+      },
+      "model_name": {
+        "after": "Gemini Transcribe 1",
+        "before": null
+      },
+      "release_date": {
+        "after": "2026-12-10",
+        "before": null
+      },
+      "release_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "1",
+        "before": null
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "gemini-transcribe-1",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-11",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-transcribe-live-1",
+        "before": null
+      },
+      "model_name": {
+        "after": "Gemini Transcribe Live 1",
+        "before": null
+      },
+      "release_date": {
+        "after": "2026-12-10",
+        "before": null
+      },
+      "release_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "1",
+        "before": null
+      }
+    },
+    "date": "2026-12-11",
+    "model_id": "gemini-transcribe-live-1",
+    "vendor": "Google"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-11",
+    "sha256": "0e831e627ae5ed6cce3d514855c4286ab2227842fc2dbcfc35f788ee778992f0",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-11",
+    "sha256": "faf02274095a7dc667d7a78c257993e29d649d92d31bd44fcc2d8c26f90a898c",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
