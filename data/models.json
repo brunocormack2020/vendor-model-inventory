@@ -6422,6 +6422,24 @@
   },
   {
     "evidence": {
+      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+    },
+    "family": "GPT",
+    "first_discovered": "2026-12-12",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-12",
+    "lifecycle_status": "unknown",
+    "model_id": "gpt-6.3-astra",
+    "model_name": "GPT-6.3 Astra",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/models/all.md"
+    ],
+    "vendor": "OpenAI",
+    "version": "6.3"
+  },
+  {
+    "evidence": {
       "lifecycle_status": "https://developers.openai.com/api/docs/models/all.md",
       "model_name": "https://developers.openai.com/api/docs/models/all.md"
     },

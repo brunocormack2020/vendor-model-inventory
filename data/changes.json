@@ -639,5 +639,66 @@
     "date": "2026-12-11",
     "sha256": "faf02274095a7dc667d7a78c257993e29d649d92d31bd44fcc2d8c26f90a898c",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "GPT",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-12",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gpt-6.3-astra",
+        "before": null
+      },
+      "model_name": {
+        "after": "GPT-6.3 Astra",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "OpenAI",
+        "before": null
+      },
+      "version": {
+        "after": "6.3",
+        "before": null
+      }
+    },
+    "date": "2026-12-12",
+    "model_id": "gpt-6.3-astra",
+    "vendor": "OpenAI"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-12",
+    "sha256": "fff28fd06bab2245d5e5aa7c031b4b1f2844dd84e06d5ce4f557697bd96d31c7",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-12",
+    "sha256": "cef95d7b70327a5ee4bfab44b4aac86cd7b89e86bf0f5ca7f0c8401654073c2c",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-12",
+    "sha256": "1a60d2adf25df92d5588147ab064525b0c4002c995b6069facc895647ce51220",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]

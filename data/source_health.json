@@ -10,7 +10,7 @@
     "status": "ok"
   },
   "anthropic_release_notes": {
-    "sha256": "0e831e627ae5ed6cce3d514855c4286ab2227842fc2dbcfc35f788ee778992f0",
+    "sha256": "cef95d7b70327a5ee4bfab44b4aac86cd7b89e86bf0f5ca7f0c8401654073c2c",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md",
     "status": "ok"
   },
@@ -30,7 +30,7 @@
     "status": "ok"
   },
   "google_release_notes": {
-    "sha256": "faf02274095a7dc667d7a78c257993e29d649d92d31bd44fcc2d8c26f90a898c",
+    "sha256": "1a60d2adf25df92d5588147ab064525b0c4002c995b6069facc895647ce51220",
     "source": "https://aistudio.google.com/docs/changelog.md",
     "status": "ok"
   },
@@ -40,7 +40,7 @@
     "status": "skipped"
   },
   "openai_catalog": {
-    "records": 108,
+    "records": 109,
     "source": "https://developers.openai.com/api/docs/models/all.md",
     "status": "ok"
   },
@@ -50,7 +50,7 @@
     "status": "ok"
   },
   "openai_release_notes": {
-    "sha256": "69d6889c549d6662b0647346264903e6f570f1bad058b3532e372d042a304eb4",
+    "sha256": "fff28fd06bab2245d5e5aa7c031b4b1f2844dd84e06d5ce4f557697bd96d31c7",
     "source": "https://developers.openai.com/api/docs/changelog.md",
     "status": "ok"
   }

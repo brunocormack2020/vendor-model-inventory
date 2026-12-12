@@ -2,7 +2,7 @@
 
 Vendor-filtered equivalent of the All Models Excel sheet, generated from [`data/models.json`](../data/models.json).
 
-**Total model identifiers:** 202
+**Total model identifiers:** 203
 
 All columns and model records are included. Empty cells indicate missing values; earliest retirement is not a confirmed shutdown. Dates and lifecycle status are reported as recorded, including historical and retired models.
 
@@ -121,6 +121,7 @@ All columns and model records are included. Empty cells indicate missing values;
 | OpenAI | GPT | GPT-6.1 Terra | gpt-6.1-terra | 6.1 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.2 Astra | gpt-6.2-astra | 6.2 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.2 Sol | gpt-6.2-sol | 6.2 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
+| OpenAI | GPT | GPT-6.3 Astra | gpt-6.3-astra | 6.3 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-12 | 2026-12-12 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | Daybreak Blue | gpt-daybreak-blue-latest |  | alias |  |  | unknown |  | deprecated |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"lifecycle&#95;status": "https://developers.openai.com/api/docs/models/all.md", "model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | Daybreak Red | gpt-daybreak-red-latest |  | alias |  |  | unknown |  | deprecated |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"lifecycle&#95;status": "https://developers.openai.com/api/docs/models/all.md", "model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT Audio | GPT-Audio | gpt-audio |  | unclassified |  |  | unknown |  | deprecated | 2026-07-20 |  |  | 2027-01-20 | day | gpt-audio-1.5 |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/deprecations.md", "https://developers.openai.com/api/docs/models/all.md"&#93; | {"deprecation&#95;date": "https://developers.openai.com/api/docs/deprecations.md", "lifecycle&#95;status": "https://developers.openai.com/api/docs/models/all.md", "model&#95;name": "https://developers.openai.com/api/docs/models/all.md", "replacement": "https://developers.openai.com/api/docs/deprecations.md", "retirement&#95;date": "https://developers.openai.com/api/docs/deprecations.md", "retirement&#95;date&#95;precision": "https://developers.openai.com/api/docs/deprecations.md"} |
