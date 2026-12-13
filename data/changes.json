@@ -700,5 +700,97 @@
     "date": "2026-12-12",
     "sha256": "1a60d2adf25df92d5588147ab064525b0c4002c995b6069facc895647ce51220",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "deprecation_date": {
+        "after": "2026-10-14",
+        "before": null
+      },
+      "replacement": {
+        "after": "gpt-6-luna",
+        "before": null
+      },
+      "retirement_date": {
+        "after": "2027-01-14",
+        "before": null
+      },
+      "retirement_date_precision": {
+        "after": "day",
+        "before": null
+      }
+    },
+    "date": "2026-12-13",
+    "model_id": "gpt-4.1",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "deprecation_date": {
+        "after": "2026-10-14",
+        "before": null
+      },
+      "replacement": {
+        "after": "gpt-6-luna",
+        "before": null
+      },
+      "retirement_date": {
+        "after": "2027-01-14",
+        "before": null
+      },
+      "retirement_date_precision": {
+        "after": "day",
+        "before": null
+      }
+    },
+    "date": "2026-12-13",
+    "model_id": "gpt-4.1-mini",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "deprecation_date": {
+        "after": "2026-10-14",
+        "before": null
+      },
+      "replacement": {
+        "after": "gpt-6-luna",
+        "before": null
+      },
+      "retirement_date": {
+        "after": "2027-01-14",
+        "before": null
+      },
+      "retirement_date_precision": {
+        "after": "day",
+        "before": null
+      }
+    },
+    "date": "2026-12-13",
+    "model_id": "gpt-4o",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "deprecation_date": {
+        "after": "2026-10-14",
+        "before": null
+      },
+      "replacement": {
+        "after": "gpt-6-luna",
+        "before": null
+      },
+      "retirement_date": {
+        "after": "2027-01-14",
+        "before": null
+      },
+      "retirement_date_precision": {
+        "after": "day",
+        "before": null
+      }
+    },
+    "date": "2026-12-13",
+    "model_id": "gpt-4o-mini",
+    "vendor": "OpenAI"
   }
 ]

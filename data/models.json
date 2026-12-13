@@ -4526,19 +4526,28 @@
     "version": "4"
   },
   {
+    "deprecation_date": "2026-10-14",
     "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations.md",
       "lifecycle_status": "https://developers.openai.com/api/docs/models/all.md",
-      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+      "model_name": "https://developers.openai.com/api/docs/models/all.md",
+      "replacement": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations.md"
     },
     "family": "GPT",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-13",
     "lifecycle_status": "deprecated",
     "model_id": "gpt-4.1",
     "model_name": "GPT-4.1",
     "release_type": "unknown",
+    "replacement": "gpt-6-luna",
+    "retirement_date": "2027-01-14",
+    "retirement_date_precision": "day",
     "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations.md",
       "https://developers.openai.com/api/docs/models/all.md"
     ],
     "vendor": "OpenAI",
@@ -4570,19 +4579,28 @@
     "version": "4.1"
   },
   {
+    "deprecation_date": "2026-10-14",
     "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations.md",
       "lifecycle_status": "https://developers.openai.com/api/docs/models/all.md",
-      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+      "model_name": "https://developers.openai.com/api/docs/models/all.md",
+      "replacement": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations.md"
     },
     "family": "GPT",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-13",
     "lifecycle_status": "deprecated",
     "model_id": "gpt-4.1-mini",
     "model_name": "GPT-4.1 mini",
     "release_type": "unknown",
+    "replacement": "gpt-6-luna",
+    "retirement_date": "2027-01-14",
+    "retirement_date_precision": "day",
     "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations.md",
       "https://developers.openai.com/api/docs/models/all.md"
     ],
     "vendor": "OpenAI",
@@ -4695,19 +4713,28 @@
     "version": "4.5"
   },
   {
+    "deprecation_date": "2026-10-14",
     "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations.md",
       "lifecycle_status": "https://developers.openai.com/api/docs/models/all.md",
-      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+      "model_name": "https://developers.openai.com/api/docs/models/all.md",
+      "replacement": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations.md"
     },
     "family": "GPT",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-13",
     "lifecycle_status": "deprecated",
     "model_id": "gpt-4o",
     "model_name": "GPT-4o",
     "release_type": "unknown",
+    "replacement": "gpt-6-luna",
+    "retirement_date": "2027-01-14",
+    "retirement_date_precision": "day",
     "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations.md",
       "https://developers.openai.com/api/docs/models/all.md"
     ],
     "vendor": "OpenAI"
@@ -4864,19 +4891,28 @@
     "version": "2024"
   },
   {
+    "deprecation_date": "2026-10-14",
     "evidence": {
+      "deprecation_date": "https://developers.openai.com/api/docs/deprecations.md",
       "lifecycle_status": "https://developers.openai.com/api/docs/models/all.md",
-      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+      "model_name": "https://developers.openai.com/api/docs/models/all.md",
+      "replacement": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date": "https://developers.openai.com/api/docs/deprecations.md",
+      "retirement_date_precision": "https://developers.openai.com/api/docs/deprecations.md"
     },
     "family": "GPT",
     "first_discovered": "2026-12-01",
     "identifier_type": "unclassified",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-13",
     "lifecycle_status": "deprecated",
     "model_id": "gpt-4o-mini",
     "model_name": "GPT-4o mini",
     "release_type": "unknown",
+    "replacement": "gpt-6-luna",
+    "retirement_date": "2027-01-14",
+    "retirement_date_precision": "day",
     "source_urls": [
+      "https://developers.openai.com/api/docs/deprecations.md",
       "https://developers.openai.com/api/docs/models/all.md"
     ],
     "vendor": "OpenAI"

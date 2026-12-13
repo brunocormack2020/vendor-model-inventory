@@ -45,7 +45,7 @@
     "status": "ok"
   },
   "openai_lifecycle": {
-    "records": 158,
+    "records": 162,
     "source": "https://developers.openai.com/api/docs/deprecations.md",
     "status": "ok"
   },
