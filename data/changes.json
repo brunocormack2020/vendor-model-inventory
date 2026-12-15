@@ -798,5 +798,149 @@
     "date": "2026-12-14",
     "sha256": "9db7bd7dde8baa421274a0279df947294848745832b5d9f322454f8a6c2bab5d",
     "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-2025-08-07",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-mini",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-mini-2025-08-07",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-nano",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-nano-2025-08-07",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-pro",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "gpt-5-pro-2025-10-06",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "o3",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "o3-2025-04-16",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "o3-pro",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "lifecycle_status": {
+        "after": "retired",
+        "before": "deprecated"
+      }
+    },
+    "date": "2026-12-15",
+    "model_id": "o3-pro-2025-06-10",
+    "vendor": "OpenAI"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-15",
+    "sha256": "bec4f7873918ea68d8860308ddb7068252058d5e9bddf1791b18fb06feb04d0c",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-15",
+    "sha256": "f577b94ef7d6f4864677c3b883fb058710c8bd8ee10cfc882eb30dcfc261dbc4",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
