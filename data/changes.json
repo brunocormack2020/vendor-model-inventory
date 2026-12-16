@@ -942,5 +942,17 @@
     "date": "2026-12-15",
     "sha256": "f577b94ef7d6f4864677c3b883fb058710c8bd8ee10cfc882eb30dcfc261dbc4",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-16",
+    "sha256": "b27a719ef86303c6e1b15dd1855a381571609b4060677d7b01c288bc8e360c36",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-16",
+    "sha256": "838249bc7ab1dcdbe2ca3019e6368f5a819a861fa63ae398acf76f5b654c4ce8",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
