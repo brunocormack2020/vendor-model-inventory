@@ -2633,6 +2633,21 @@
     "version": "1"
   },
   {
+    "evidence": {},
+    "family": "Gemini",
+    "first_discovered": "2026-12-16",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-16",
+    "lifecycle_status": "unknown",
+    "model_id": "gemini-live-1",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://aistudio.google.com/docs/models.md"
+    ],
+    "vendor": "Google",
+    "version": "1"
+  },
+  {
     "evidence": {
       "lifecycle_status": "https://aistudio.google.com/docs/deprecations.md",
       "release_date": "https://aistudio.google.com/docs/deprecations.md",
@@ -2659,6 +2674,21 @@
     ],
     "vendor": "Google",
     "version": "2.5"
+  },
+  {
+    "evidence": {},
+    "family": "Gemini",
+    "first_discovered": "2026-12-16",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-16",
+    "lifecycle_status": "unknown",
+    "model_id": "gemini-live-duplex-1",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://aistudio.google.com/docs/models.md"
+    ],
+    "vendor": "Google",
+    "version": "1"
   },
   {
     "earliest_retirement_date": null,

@@ -954,5 +954,101 @@
     "date": "2026-12-16",
     "sha256": "838249bc7ab1dcdbe2ca3019e6368f5a819a861fa63ae398acf76f5b654c4ce8",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-16",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-live-1",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "1",
+        "before": null
+      }
+    },
+    "date": "2026-12-16",
+    "model_id": "gemini-live-1",
+    "vendor": "Google"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-16",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-live-duplex-1",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "1",
+        "before": null
+      }
+    },
+    "date": "2026-12-16",
+    "model_id": "gemini-live-duplex-1",
+    "vendor": "Google"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-16",
+    "sha256": "cbaac31d595a7f6cd32ec6dbb11ae4ccac1dbaa74c86797fd4bb590c897d8600",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-16",
+    "sha256": "70bcdcd82fd5971dc9b04cd60dd949683eb2e80721269970ea8d48887d2ee799",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-16",
+    "sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
