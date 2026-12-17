@@ -1050,5 +1050,11 @@
     "date": "2026-12-16",
     "sha256": "85abc1a4f447446a42ef98b06a7a28466006d8da9a72e15d0946c8cdd55bbe4f",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-17",
+    "sha256": "eaaadb9aafba1c56c4d94d37c1b9e98a0cc12ade96644d97e40ca7b32b54aab3",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
   }
 ]

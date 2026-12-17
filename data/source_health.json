@@ -10,7 +10,7 @@
     "status": "ok"
   },
   "anthropic_release_notes": {
-    "sha256": "70bcdcd82fd5971dc9b04cd60dd949683eb2e80721269970ea8d48887d2ee799",
+    "sha256": "eaaadb9aafba1c56c4d94d37c1b9e98a0cc12ade96644d97e40ca7b32b54aab3",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md",
     "status": "ok"
   },
