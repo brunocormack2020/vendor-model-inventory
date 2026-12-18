@@ -2635,6 +2635,21 @@
   {
     "evidence": {},
     "family": "Gemini",
+    "first_discovered": "2026-12-18",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-18",
+    "lifecycle_status": "unknown",
+    "model_id": "gemini-helium",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://aistudio.google.com/docs/models.md"
+    ],
+    "vendor": "Google",
+    "version": ""
+  },
+  {
+    "evidence": {},
+    "family": "Gemini",
     "first_discovered": "2026-12-16",
     "identifier_type": "unclassified",
     "last_updated": "2026-12-16",
@@ -6971,6 +6986,24 @@
     ],
     "vendor": "OpenAI",
     "version": "1.1"
+  },
+  {
+    "evidence": {
+      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+    },
+    "family": "GPT Live",
+    "first_discovered": "2026-12-18",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-18",
+    "lifecycle_status": "unknown",
+    "model_id": "gpt-live-1.2",
+    "model_name": "GPT-Live-1.2",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/models/all.md"
+    ],
+    "vendor": "OpenAI",
+    "version": "1.2"
   },
   {
     "evidence": {

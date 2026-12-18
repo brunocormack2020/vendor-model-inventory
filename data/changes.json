@@ -1056,5 +1056,105 @@
     "date": "2026-12-17",
     "sha256": "eaaadb9aafba1c56c4d94d37c1b9e98a0cc12ade96644d97e40ca7b32b54aab3",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "GPT Live",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-18",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gpt-live-1.2",
+        "before": null
+      },
+      "model_name": {
+        "after": "GPT-Live-1.2",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "OpenAI",
+        "before": null
+      },
+      "version": {
+        "after": "1.2",
+        "before": null
+      }
+    },
+    "date": "2026-12-18",
+    "model_id": "gpt-live-1.2",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "Gemini",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-18",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gemini-helium",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Google",
+        "before": null
+      },
+      "version": {
+        "after": "",
+        "before": null
+      }
+    },
+    "date": "2026-12-18",
+    "model_id": "gemini-helium",
+    "vendor": "Google"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-18",
+    "sha256": "2663a0bf01d0d90cf950caccdb389ca78ad0c5ad3a904f1e7d7baeff36b41fd9",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-18",
+    "sha256": "44c22df9baadfb7a2dbec45dd70f73a103fc2662770dd4e263d84e6bf59a8b6c",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-18",
+    "sha256": "5ad844c6b7e35a6209e42d6194265b1ff7ae60e0ac52c63f36d6ab3e5e496d18",
+    "source": "https://aistudio.google.com/docs/changelog.md"
   }
 ]
