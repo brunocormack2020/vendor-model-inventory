@@ -1174,5 +1174,176 @@
     "date": "2026-12-19",
     "sha256": "27f4b758bb2014019d5d567db1804562fa554d11416618d2ecc5aca2cf52df90",
     "source": "https://aistudio.google.com/docs/changelog.md"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "claude-opus-5-6 or claude-opus-5-5",
+        "before": "claude-opus-5-5"
+      }
+    },
+    "date": "2026-12-21",
+    "model_id": "claude-opus-4-5-20251101",
+    "vendor": "Anthropic"
+  },
+  {
+    "changes": {
+      "replacement": {
+        "after": "claude-sonnet-5-6",
+        "before": "claude-sonnet-5-5"
+      }
+    },
+    "date": "2026-12-21",
+    "model_id": "claude-sonnet-4-5-20250929",
+    "vendor": "Anthropic"
+  },
+  {
+    "changes": {
+      "family": {
+        "after": "GPT",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-21",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "unknown",
+        "before": null
+      },
+      "model_id": {
+        "after": "gpt-6.2-cyber",
+        "before": null
+      },
+      "model_name": {
+        "after": "GPT-6.2 Cyber",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "OpenAI",
+        "before": null
+      },
+      "version": {
+        "after": "6.2",
+        "before": null
+      }
+    },
+    "date": "2026-12-21",
+    "model_id": "gpt-6.2-cyber",
+    "vendor": "OpenAI"
+  },
+  {
+    "changes": {
+      "earliest_retirement_date": {
+        "after": "2027-12-21",
+        "before": null
+      },
+      "earliest_retirement_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "family": {
+        "after": "Claude Opus",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-21",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "claude-opus-5-6",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Anthropic",
+        "before": null
+      },
+      "version": {
+        "after": "5.6",
+        "before": null
+      }
+    },
+    "date": "2026-12-21",
+    "model_id": "claude-opus-5-6",
+    "vendor": "Anthropic"
+  },
+  {
+    "changes": {
+      "earliest_retirement_date": {
+        "after": "2027-12-21",
+        "before": null
+      },
+      "earliest_retirement_date_precision": {
+        "after": "day",
+        "before": null
+      },
+      "family": {
+        "after": "Claude Sonnet",
+        "before": null
+      },
+      "first_discovered": {
+        "after": "2026-12-21",
+        "before": null
+      },
+      "identifier_type": {
+        "after": "unclassified",
+        "before": null
+      },
+      "lifecycle_status": {
+        "after": "active",
+        "before": null
+      },
+      "model_id": {
+        "after": "claude-sonnet-5-6",
+        "before": null
+      },
+      "release_type": {
+        "after": "unknown",
+        "before": null
+      },
+      "vendor": {
+        "after": "Anthropic",
+        "before": null
+      },
+      "version": {
+        "after": "5.6",
+        "before": null
+      }
+    },
+    "date": "2026-12-21",
+    "model_id": "claude-sonnet-5-6",
+    "vendor": "Anthropic"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-21",
+    "sha256": "f50bf57d980578414cb37e10d3e56e7dbd8b59ea80521f18343bd45a80940352",
+    "source": "https://developers.openai.com/api/docs/changelog.md"
+  },
+  {
+    "change": "release_notes_changed_review_required",
+    "date": "2026-12-21",
+    "sha256": "971ac6448f67df398734d0c248802924c512e75ae8e3d01fe1efe74bae2061d9",
+    "source": "https://platform.claude.com/docs/en/release-notes/overview.md"
   }
 ]

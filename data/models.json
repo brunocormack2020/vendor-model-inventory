@@ -522,19 +522,19 @@
       "deprecation_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "model_name": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
       "retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
     },
     "family": "Claude Opus",
     "first_discovered": "2026-12-01",
     "identifier_type": "snapshot",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-21",
     "lifecycle_status": "deprecated",
     "model_id": "claude-opus-4-5-20251101",
     "model_name": "Claude Opus 4.5",
     "release_type": "unknown",
-    "replacement": "claude-opus-5-5",
+    "replacement": "claude-opus-5-6 or claude-opus-5-5",
     "retirement_date": "2027-01-22",
     "retirement_date_precision": "day",
     "source_urls": [
@@ -651,6 +651,27 @@
     ],
     "vendor": "Anthropic",
     "version": "5.5"
+  },
+  {
+    "earliest_retirement_date": "2027-12-21",
+    "earliest_retirement_date_precision": "day",
+    "evidence": {
+      "earliest_retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "earliest_retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    },
+    "family": "Claude Opus",
+    "first_discovered": "2026-12-21",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-21",
+    "lifecycle_status": "active",
+    "model_id": "claude-opus-5-6",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    ],
+    "vendor": "Anthropic",
+    "version": "5.6"
   },
   {
     "deprecation_date": "2025-08-13",
@@ -780,19 +801,19 @@
       "deprecation_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "model_name": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "replacement": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
       "retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
       "retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
     },
     "family": "Claude Sonnet",
     "first_discovered": "2026-12-01",
     "identifier_type": "snapshot",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-21",
     "lifecycle_status": "retired",
     "model_id": "claude-sonnet-4-5-20250929",
     "model_name": "Claude Sonnet 4.5",
     "release_type": "unknown",
-    "replacement": "claude-sonnet-5-5",
+    "replacement": "claude-sonnet-5-6",
     "retirement_date": "2026-11-30",
     "retirement_date_precision": "day",
     "source_urls": [
@@ -864,6 +885,27 @@
     ],
     "vendor": "Anthropic",
     "version": "5.5"
+  },
+  {
+    "earliest_retirement_date": "2027-12-21",
+    "earliest_retirement_date_precision": "day",
+    "evidence": {
+      "earliest_retirement_date": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "earliest_retirement_date_precision": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "lifecycle_status": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    },
+    "family": "Claude Sonnet",
+    "first_discovered": "2026-12-21",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-21",
+    "lifecycle_status": "active",
+    "model_id": "claude-sonnet-5-6",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
+    ],
+    "vendor": "Anthropic",
+    "version": "5.6"
   },
   {
     "evidence": {
@@ -6476,6 +6518,24 @@
     "lifecycle_status": "unknown",
     "model_id": "gpt-6.2-astra",
     "model_name": "GPT-6.2 Astra",
+    "release_type": "unknown",
+    "source_urls": [
+      "https://developers.openai.com/api/docs/models/all.md"
+    ],
+    "vendor": "OpenAI",
+    "version": "6.2"
+  },
+  {
+    "evidence": {
+      "model_name": "https://developers.openai.com/api/docs/models/all.md"
+    },
+    "family": "GPT",
+    "first_discovered": "2026-12-21",
+    "identifier_type": "unclassified",
+    "last_updated": "2026-12-21",
+    "lifecycle_status": "unknown",
+    "model_id": "gpt-6.2-cyber",
+    "model_name": "GPT-6.2 Cyber",
     "release_type": "unknown",
     "source_urls": [
       "https://developers.openai.com/api/docs/models/all.md"

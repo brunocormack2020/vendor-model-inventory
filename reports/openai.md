@@ -2,7 +2,7 @@
 
 Vendor-filtered equivalent of the All Models Excel sheet, generated from [`data/models.json`](../data/models.json).
 
-**Total model identifiers:** 204
+**Total model identifiers:** 205
 
 All columns and model records are included. Empty cells indicate missing values; earliest retirement is not a confirmed shutdown. Dates and lifecycle status are reported as recorded, including historical and retired models.
 
@@ -120,6 +120,7 @@ All columns and model records are included. Empty cells indicate missing values;
 | OpenAI | GPT | GPT-6.1 Sol | gpt-6.1-sol | 6.1 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.1 Terra | gpt-6.1-terra | 6.1 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.2 Astra | gpt-6.2-astra | 6.2 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
+| OpenAI | GPT | GPT-6.2 Cyber | gpt-6.2-cyber | 6.2 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-21 | 2026-12-21 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.2 Sol | gpt-6.2-sol | 6.2 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | GPT-6.3 Astra | gpt-6.3-astra | 6.3 | unclassified |  |  | unknown |  | unknown |  |  |  |  |  |  |  |  | 2026-12-12 | 2026-12-12 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |
 | OpenAI | GPT | Daybreak Blue | gpt-daybreak-blue-latest |  | alias |  |  | unknown |  | deprecated |  |  |  |  |  |  |  |  | 2026-12-01 | 2026-12-01 | &#91;"https://developers.openai.com/api/docs/models/all.md"&#93; | {"lifecycle&#95;status": "https://developers.openai.com/api/docs/models/all.md", "model&#95;name": "https://developers.openai.com/api/docs/models/all.md"} |

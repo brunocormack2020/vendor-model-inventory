@@ -5,12 +5,12 @@
     "status": "skipped"
   },
   "anthropic_lifecycle": {
-    "records": 46,
+    "records": 48,
     "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
     "status": "ok"
   },
   "anthropic_release_notes": {
-    "sha256": "8fe931b854141ffb3923a9de5a67780cb82c8f52b95e5909eddc5cfcc74555eb",
+    "sha256": "971ac6448f67df398734d0c248802924c512e75ae8e3d01fe1efe74bae2061d9",
     "source": "https://platform.claude.com/docs/en/release-notes/overview.md",
     "status": "ok"
   },
@@ -42,7 +42,7 @@
     "status": "skipped"
   },
   "openai_catalog": {
-    "records": 110,
+    "records": 111,
     "source": "https://developers.openai.com/api/docs/models/all.md",
     "status": "ok"
   },
@@ -52,7 +52,7 @@
     "status": "ok"
   },
   "openai_release_notes": {
-    "sha256": "056ee4c27315ddba8ef9af282796470d946d7b241beafa5cd3af0d4b4d463f37",
+    "sha256": "f50bf57d980578414cb37e10d3e56e7dbd8b59ea80521f18343bd45a80940352",
     "source": "https://developers.openai.com/api/docs/changelog.md",
     "status": "ok"
   }
